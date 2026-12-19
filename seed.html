@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <title>Seed — Urban Threads</title>
+</head>
+<body data-page="seed">
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main">
+      <a href="index.html" class="logo">URBAN<span>THREADS</span></a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" data-page="index">Home</a></li>
+        <li><a href="shop.html" data-page="shop">Shop</a></li>
+        <li><a href="cart.html" data-page="cart">Cart <span class="cart-count" id="cart-count" hidden>0</span></a></li>
+        <li class="nav-user" id="nav-user" hidden></li>
+        <li><a href="login.html" class="btn btn-small" id="nav-login">Log in</a></li>
+        <li><button type="button" class="btn btn-small btn-outline" id="nav-logout" hidden>Log out</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="auth-page">
+    <div class="auth-card">
+      <h1>Seed products</h1>
+      <p class="muted">Developer helper: adds 10 sample products to the Firestore <code>products</code> collection. Run once, then remove this page (or lock the rules) before submitting.</p>
+      <button type="button" class="btn btn-block" id="seed-btn">Add sample products</button>
+      <p id="seed-log" class="status"></p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="index.html" class="logo">URBAN<span>THREADS</span></a>
+      <p class="muted">&copy; 2026 Urban Threads. Built with Firebase.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="js/seed.js"></script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <title>Shop — Urban Threads</title>
+</head>
+<body data-page="shop">
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main">
+      <a href="index.html" class="logo">URBAN<span>THREADS</span></a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" data-page="index">Home</a></li>
+        <li><a href="shop.html" data-page="shop">Shop</a></li>
+        <li><a href="cart.html" data-page="cart">Cart <span class="cart-count" id="cart-count" hidden>0</span></a></li>
+        <li class="nav-user" id="nav-user" hidden></li>
+        <li><a href="login.html" class="btn btn-small" id="nav-login">Log in</a></li>
+        <li><button type="button" class="btn btn-small btn-outline" id="nav-logout" hidden>Log out</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container section">
+    <div class="page-head">
+      <h1>Shop</h1>
+      <span class="muted" id="result-count"></span>
+    </div>
+
+    <div class="toolbar">
+      <div class="chips" id="category-chips" role="group" aria-label="Filter by category"></div>
+      <div class="toolbar-right">
+        <label class="sr-only" for="search">Search products</label>
+        <input type="search" id="search" class="input" placeholder="Search products…" />
+        <label class="sr-only" for="sort">Sort products</label>
+        <select id="sort" class="input">
+          <option value="name-asc">Name (A–Z)</option>
+          <option value="price-asc">Price: low to high</option>
+          <option value="price-desc">Price: high to low</option>
+        </select>
+      </div>
+    </div>
+
+    <p class="status" id="shop-status">Loading products…</p>
+    <div class="product-grid" id="product-grid"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="index.html" class="logo">URBAN<span>THREADS</span></a>
+      <p class="muted">&copy; 2026 Urban Threads. Built with Firebase.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="js/shop.js"></script>
+</body>
+</html>

@@ -2,8 +2,8 @@
 
 A responsive streetwear online store built with **HTML, CSS and vanilla JavaScript**, using **Firebase Authentication** for accounts and **Cloud Firestore** for products, users and carts.
 
-**Live site:** _add your Netlify link here_
-**Video walkthrough:** _add your Loom link here_
+**Live site:** https://urban-threads-zak.netlify.app
+**Video walkthrough:** _add after recording_
 
 ## Features
 
